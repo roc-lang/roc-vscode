@@ -2,7 +2,7 @@
 	"name": "roc",
 	"displayName": "Roc",
 	"description": "Official Roc language support: syntax highlighting, diagnostics, formatting, hover, completion, rename and more.",
-	"version": "0.1.0",
+	"version": "0.2.0",
 	"publisher": "roc-lang",
 	"license": "MIT",
 	"icon": "images/icon.png",
